@@ -1,10 +1,10 @@
-package com.example.tock_reservation;
+package com.girishkumar.stockreservation;
 
 import org.junit.jupiter.api.Test;
 import org.springframework.boot.test.context.SpringBootTest;
 
 @SpringBootTest
-class TockReservationApplicationTests {
+class StockReservationApplicationTests {
 
 	@Test
 	void contextLoads() {

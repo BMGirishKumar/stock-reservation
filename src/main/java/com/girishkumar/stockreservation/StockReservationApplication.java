@@ -1,13 +1,13 @@
-package com.example.tock_reservation;
+package com.girishkumar.stockreservation;
 
 import org.springframework.boot.SpringApplication;
 import org.springframework.boot.autoconfigure.SpringBootApplication;
 
 @SpringBootApplication
-public class TockReservationApplication {
+public class StockReservationApplication {
 
 	public static void main(String[] args) {
-		SpringApplication.run(TockReservationApplication.class, args);
+		SpringApplication.run(StockReservationApplication.class, args);
 	}
 
 }
